@@ -971,6 +971,27 @@ a {
     white-space: nowrap;
 }
 
+.project-main .project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.1rem;
+    margin-top: 0.7rem;
+    font-family: var(--mono);
+    font-size: 0.74rem;
+}
+
+.project-main .project-links a {
+    color: var(--signal);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: border-color 0.25s var(--ease);
+}
+
+.project-main .project-links a:hover,
+.project-main .project-links a:focus-visible {
+    border-bottom-color: currentColor;
+}
+
 .project-arrow {
     font-size: 1.1rem;
     color: rgba(228, 236, 243, 0.45);
